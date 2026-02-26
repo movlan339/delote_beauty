@@ -1,0 +1,194 @@
+<!doctype html>
+<html class="h-full" lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/src/style.css" rel="stylesheet">
+    <script type="module" src="/src/main.js" defer></script>
+    <title>Delote Beauty</title>
+</head>
+
+<body class="flex flex-col h-full">
+   <header class="absolute top-0 left-0 w-full">
+      <div class="container">
+         <nav class="flex justify-between items-center gap-4 py-7.5 border-b border-white/50">
+            <a class="hover:scale-110 duration-300" href="/">
+               <img src="/icons/instagram.svg" alt="Instagram">
+            </a>
+            <ul class="min-[670px]:flex gap-6 lg:gap-20 hidden">
+               <li>
+                  <a class="text-accent pb-[1.5px] border-b border-accent text-lg font-semibold" href="">Главная</a>
+               </li>
+               <li>
+                  <a class="text-lg font-semibold hover:text-accent duration-300" href="/team.html">Мастера</a>
+               </li>
+               <li>
+                  <a class="text-lg font-semibold hover:text-accent duration-300" href="./price.html">Косметика</a>
+               </li>
+            </ul>
+            <a class="hover:scale-110 duration-300" href="">
+               <img src="/icons/logo.svg" alt="Logo">
+            </a>
+            <ul class="min-[670px]:flex gap-6 lg:gap-20 hidden">
+               <li>
+                  <a class="text-lg font-semibold hover:text-accent duration-300" href="">Акции</a>
+               </li>
+               <li>
+                  <a class="text-lg font-semibold hover:text-accent duration-300" href="">Отзывы</a>
+               </li>
+               <li>
+                  <a class="text-lg font-semibold hover:text-accent duration-300" href="./contact.html">Контакты</a>
+               </li>
+            </ul>
+            <button class="hover:scale-110 duration-300" id="menu-open" type="button">
+               <img src="/icons/menu.svg" alt="Menu">
+            </button>
+         </nav>
+      </div>
+   
+   
+      <div class="h-screen max-w-118.75 w-full px-20 pt-10 bg-bg absolute flex flex-col justify-center top-0 -right-full z-50 transition-all duration-500" id="menu">
+         <button class="left-20 absolute top-10 " type="button" id="close-btn">
+            <img src="/icons/close-icon.svg" alt="">
+         </button>
+   
+         <div>
+            <p class="pb-20">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ipsum, adipiscing amet in egestas sem
+               dui, arcu faucibus
+               scelerisque. Nisl est felis id volutpat. Sed dolor fermentum amet lectus nibh quis. Tortor donec pellentesque
+               leo ac
+               placerat. Morbi.</p>
+            <div class="mb-15">
+               <h4 class="font-bold text-2xl mb-6">Контакты</h4>
+               <div class="flex flex-col gap-3.5">
+                  <a href="">+7 (812) 123-45-67</a>
+                  <a href="">+7 (911) 123-45-67</a>
+                  <p>Новоостровский проспект, дом 36 лит. С</p>
+               </div>
+            </div>
+   
+            <div>
+               <h5 class="font-bold text-2xl mb-6">Режим работы</h5>
+               <div class="flex flex-col gap-3.5">
+                  <p>C 10:00 до 21:00 (Пн-Пт)</p>
+                  <p>С 11:00 до 20:00 (Сб-Вс)</p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </header>
+
+    <main class="flex-1">
+        <section class="pt-45">
+            <div class="container">
+                <h1 class="font-bold text-5xl text-center mb-20">Наши Мастера</h1>
+                <!-- карточки -->
+                <div class="flex gap-x-11 gap-y-15 justify-center flex-wrap mb-37.5">
+
+                    <div class="max-w-99">
+                        <div
+                            class="relative before:absolute before:w-full before:h-full before:-top-5 before:-right-5 before:-z-1 before:border before:border-accent">
+                            <img class="mb-7.5" src="/team/1.webp" alt="Парикмахерские услуги">
+                        </div>
+                        <p class="text-[27px] font-bold mb-2.5">Парикмахерские услуги</p>
+                        <p class="text-lg">Визажист</p>
+                    </div>
+
+                    <div class="max-w-99">
+                        <div
+                            class="relative before:absolute before:w-full before:h-full before:-top-5 before:-right-5 before:-z-1 before:border before:border-accent">
+                            <img class="mb-7.5" src="/team/2.webp" alt="Парикмахерские услуги">
+                        </div>
+                        <p class="text-[27px] font-bold mb-2.5">Маникюр</p>
+                        <p class="text-lg">Визажист</p>
+                    </div>
+
+                    <div class="max-w-99">
+                        <div
+                            class="relative before:absolute before:w-full before:h-full before:-top-5 before:-right-5 before:-z-1 before:border before:border-accent">
+                            <img class="mb-7.5" src="/team/1.webp" alt="Парикмахерские услуги">
+                        </div>
+                        <p class="text-[27px] font-bold mb-2.5">Педикюр</p>
+                        <p class="text-lg">Визажист</p>
+                    </div>
+
+                    <div class="max-w-99">
+                        <div
+                            class="relative before:absolute before:w-full before:h-full before:-top-5 before:-right-5 before:-z-1 before:border before:border-accent">
+                            <img class="mb-7.5" src="/team/3.webp" alt="Парикмахерские услуги">
+                        </div>
+                        <p class="text-[27px] font-bold mb-2.5">Косметология</p>
+                        <p class="text-lg">Визажист</p>
+                    </div>
+
+                    <div class="max-w-99">
+                        <div
+                            class="relative before:absolute before:w-full before:h-full before:-top-5 before:-right-5 before:-z-1 before:border before:border-accent">
+                            <img class="mb-7.5" src="/team/4.webp" alt="Парикмахерские услуги">
+                        </div>
+                        <p class="text-[27px] font-bold mb-2.5">Эстетист по телу</p>
+                        <p class="text-lg">Визажист</p>
+                    </div>
+
+                    <div class="max-w-99">
+                        <div
+                            class="relative before:absolute before:w-full before:h-full before:-top-5 before:-right-5 before:-z-1 before:border before:border-accent">
+                            <img class="mb-7.5" src="/team/5.webp" alt="Парикмахерские услуги">
+                        </div>
+                        <p class="text-[27px] font-bold mb-2.5">Визаж</p>
+                        <p class="text-lg">Визажист</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+      <footer class="">
+         <div class="container">
+            <div class="py-20 border-t border-b border-white/50 flex justify-between gap-6 max-[520px]:items-center max-[520px]:justify-start max-[520px]:flex-col">
+               <!-- 1 часть -->
+               <div class="flex max-[520px]:text-center gap-10 lg:gap-48 max-[520px]:flex-col max-[520px]:items-center">
+                  <a href="#">
+                     <img src="/icons/logo.svg" alt="логотип">
+                  </a>
+                  <div>
+                     <h4 class="font-bold text-2xl mb-6">Контакты</h4>
+                     <div class="flex flex-col gap-3.5">
+                        <a href="">+7 (812) 123-45-67</a>
+                        <a href="">+7 (911) 123-45-67</a>
+                        <p>Новоостровский проспект, дом 36 лит. С</p>
+                     </div>
+      
+                  </div>
+               </div>
+               <!-- 2 часть -->
+               <div class="flex gap-4 sm:gap-10 lg:gap-48 max-[520px]:flex-col max-[520px]:items-center">
+                  <div>
+                     <h5 class="font-bold text-2xl mb-6">Режим работы</h5>
+                     <div class="flex flex-col gap-3.5">
+                        <p>C 10:00 до 21:00 (Пн-Пт)</p>
+                        <p>С 11:00 до 20:00 (Сб-Вс)</p>
+                     </div>
+                  </div>
+                  <div class="max-[520px]:flex max-[520px]:flex-col max-[520px]:items-center">
+                     <h6 class="font-bold text-2xl mb-6">Мы в Instagram</h6>
+                     <a href="">
+                        <img src="/icons/instagram.svg" alt="">
+                     </a>
+                  </div>
+               </div>
+            </div>
+      
+      
+            <p class="text-lg text-center py-7.5 text-white/50">Copyright © 2017 - 2022</p>
+      
+         </div>
+      </footer>
+
+
+</body>
+
+</html>
